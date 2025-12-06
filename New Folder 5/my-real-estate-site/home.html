@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tigray Real Estate - Find Your Home | EthioHomes</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1 class="logo"><i class="fas fa-home"></i> Emnetrealeastate</h1>
+            <nav>
+                <ul>
+                    <li><a href="home.html" class="active">Home</a></li>
+                    <li><a href="agents.html">Agents</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="container">
+
+                <h2>Find Your Perfect Home in Tigray</h2>
+                <p>Discover a wide range of properties for sale and rent in Mekelle, Shire, Adigrat, and beyond.</p>
+            </div>
+            
+        <div class="hero">
+            <div class="container">
+                <form id="filter-form">
+                    <div class="filter-group">
+                        <label for="location-filter">Location</label>
+                        <select id="location-filter">
+                            <option value="all">All Locations</option>
+                            <option value="mekelle">Mekelle</option>
+                            <option value="shire">Shire</option>
+                            <option value="adigrat">Adigrat</option>
+                            <option value="axum">Axum</option>
+                            <option value="rama">Rama</option>
+                            <option value="maichew">Maichew</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="type-filter">Property Type</label>
+                        <select id="type-filter">
+                            <option value="all">All Types</option>
+                            <option value="apartment">Apartment</option>
+                            <option value="villa">Villa</option>
+                            <option value="studio">Studio</option>
+                            <option value="house">House</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="status-filter">Status</label>
+                        <select id="status-filter">
+                            <option value="all">For Sale & Rent</option>
+                            <option value="for-sale">For Sale</option>
+                            <option value="for-rent">For Rent</option>
+                        </select>
+                    </div>
+                </form>
+            </div>
+        </div>
+</section>
+        <section class="property-listings">
+            <div class="container">
+                <h3>Available Properties</h3>
+                <div id="property-grid" class="property-grid">
+                    
+             <div class="property-card" data-location="mekelle" data-type="villa" data-status="for-sale">
+                        <div class="card-image-placeholder">
+                            <img src="contemporary_house_exterior_property.png">
+                        </div>
+                        <div class="card-content">
+                            <h4>Spacious Family Villa in Mekelle</h4>
+                            <p class="price">ብር 15,000,000</p>
+                            <p class="location"><i class="fas fa-map-marker-alt"></i> Mekelle, Tigray</p>
+                            <p class="details">5 Beds | 3 Baths | 500 sqm</p>
+                            
+                            <a href="property-mekelle-villa.html" class="view-details-btn">View Details</a>
+                        </div>
+                    </div>
+                    
+                    <div class="property-card" data-location="adigrat" data-type="apartment" data-status="for-rent">
+                        <div class="card-image-placeholder">
+                            <img src="modern_apartment_building_exterior.png">
+                        </div>
+                        <div class="card-content">
+                            <h4>Modern Apartment in Adigrat</h4>
+                            <p class="price">ብር 7,000 <span>/ month</span></p>
+                            <p class="location"><i class="fas fa-map-marker-alt"></i> Adigrat, Tigray</p>
+                            <p class="details">2 Beds | 2 Baths | 120 sqm</p>
+                            
+                            <a href="property-adigrat-apartment.html" class="view-details-btn">View Details</a>
+                        </div>
+                    </div>
+                    
+                    <div class="property-card" data-location="axum" data-type="house" data-status="for-sale">
+                        <div class="card-image-placeholder">
+                            <img src="traditional_family_home_exterior.png">
+                        </div>
+                        <div class="card-content">
+                            <h4>Traditional House in Axum</h4>
+                            <p class="price">ብር 4,500,000</p>
+                            <p class="location"><i class="fas fa-map-marker-alt"></i> Axum, Tigray</p>
+                            <p class="details">4 Beds | 2 Baths | 300 sqm</p>
+                            <a href="property-axum-house.html" class="view-details-btn">View Details</a>
+                        </div>
+                    </div>
+                    
+                    <div class="property-card" data-location="shire" data-type="studio" data-status="for-rent">
+                        <div class="card-image-placeholder">
+                            <img src="modern_living_room_interior.png">
+                        </div>
+                        <div class="card-content">
+                            <h4>Cozy Studio in Shire</h4>
+                            <p class="price">ብር 3,500 <span>/ month</span></p>
+                            <p class="location"><i class="fas fa-map-marker-alt"></i> Shire, Tigray</p>
+                            <p class="details">1 Bed | 1 Bath | 50 sqm</p>
+                            <a href="property-shire-studio.html" class="view-details-btn">View Details</a>
+                        </div>
+                    </div>
+                    
+                    <div class="property-card" data-location="maichew" data-type="villa" data-status="for-sale">
+                        <div class="card-image-placeholder">
+                            <img src="contemporary_house_exterior_property.png">
+                        </div>
+                        <div class="card-content">
+                            <h4>Luxury Villa with Garden in Maichew</h4>
+                            <p class="price">ብር 8,800,000</p>
+                            <p class="location"><i class="fas fa-map-marker-alt"></i> Maichew, Tigray</p>
+                            <p class="details">6 Beds | 4 Baths | 600 sqm</p>
+                            <a href="property-maichew-villa.html" class="view-details-btn">View Details</a>
+                        </div>
+                    </div>
+                    
+                    <div class="property-card" data-location="mekelle" data-type="apartment" data-status="for-rent">
+                        <div class="card-image-placeholder">
+                            <img src="luxury_home_hero_image.png">
+                        </div>
+                        <div class="card-content">
+                            <h4>Penthouse for Lease in Mekelle</h4>
+                            <p class="price">ብር 20,000 <span>/ month</span></p>
+                            <p class="location"><i class="fas fa-map-marker-alt"></i> Mekelle, Tigray</p>
+                            <p class="details">3 Beds | 3 Baths | 200 sqm</p>
+                            <a href="property-mekelle-penthouse.html" class="view-details-btn">View Details</a>
+                        </div>
+                    </div>
+                
+                    <div class="property-card" data-location="rama" data-type="house" data-status="for-sale">
+                        <div class="card-image-placeholder">
+                            <img src="luxury_bedroom_interior.png">
+                        </div>
+                        <div class="card-content">
+                            <h4>Affordable Family Home in Rama</h4>
+                            <p class="price">ብር 2,200,000</p>
+                            <p class="location"><i class="fas fa-map-marker-alt"></i> Rama, Tigray</p>
+                            <p class="details">3 Beds | 1 Bath | 180 sqm</p>
+                            <a href="property-rama-house.html" class="view-details-btn">View Details</a>
+                        </div>
+                    </div>
+                     
+                    <div class="property-card" data-location="adigrat" data-type="house" data-status="for-rent">
+                        <div class="card-image-placeholder">
+                            <img src="luxury_home_hero_image.png">
+                        </div>
+                        <div class="card-content">
+                            <h4>3-Bedroom House for Rent in Adigrat</h4>
+                            <p class="price">ብር 5,500 <span>/ month</span></p>
+                            <p class="location"><i class="fas fa-map-marker-alt"></i> Adigrat, Tigray</p>
+                            <p class="details">3 Beds | 2 Baths | 160 sqm</p>
+                            <a href="property-adigrat-house-rent.html" class="view-details-btn">View Details</a>
+                        </div>
+                    </div>
+                     <div class="property-card" data-location="adigrat" data-type="house" data-status="for-rent">
+                        <div class="card-image-placeholder">
+                            <img src="commercial_office_building.png">
+                        </div>
+                        <div class="card-content">
+                            <h4>commercial officefor Rent in Adigrat</h4>
+                            <p class="price">ብር 50,500 <span>/ month</span></p>
+                            <p class="location"><i class="fas fa-map-marker-alt"></i> Adigrat, Tigray</p>
+                            <p class="details">3  | 2 Baths | 160 sqm</p>
+                            <a href="property-adigrat-office.html" class="view-details-btn">View Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+   <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 class="footer-title">Emnetrealeastate</h3>
+                    <p class="footer-text">Your trusted partner in finding the perfect home. Excellence in real estate since 1995.</p>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="home.html">Home</a></li>
+                        <li><a href="agents.html">agents</a></li>
+                        <li><a href="contact.html">contact</a></li>
+                       
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Popular Locations</h4>
+                    <ul class="footer-location">
+                        <li>Mekelle</li>
+                        <li>Shire</li>
+                        <li>Rama</li>
+                        <li>Adgrat</li>
+                        <li>Maichew</li>
+                        <li>Axum</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Contact Us</h4>
+                    <ul class="footer-contact">
+                        <li>📞 +251947728085</li>
+                        <li>✉️ Emnetrealeastate@gmail.com</li>
+                        <li>📍 Mekelle ,kebelle16</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Emnetrealeastate. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
